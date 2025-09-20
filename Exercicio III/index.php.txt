@@ -1,0 +1,22 @@
+<?php
+$produtos = [
+    ["nome" => "celular ", "quantidade" => 10, "preco" => 8.0],
+    ["nome" => "computador ", "quantidade" => 8, "preco" => 7.0],
+    ["nome" => "geladeira ", "quantidade" => 20, "preco" => 14.0],
+    ["nome" => "bicicleta", "quantidade" => 5, "preco" => 4.5]
+    ];
+    
+    echo str_pad("nome", 15) . str_pad("quantidade", 15) .  str_pad("preco", 15) . ("ValorTotal\n");
+    
+    
+    foreach($produtos as $produto){
+        $valor = $produto["quantidade"] * $produto["preco"];
+        
+      echo str_pad($produto["nome"], 20) .
+      str_pad($produto["quantidade"], 15) . 
+      str_pad("R$ ". number_format($produto["preco"], 2, ',', ','), 20).
+      "R$ ". number_format($valor, 2, ',', ',') . "\n";
+    }
+    
+    
+?>
